@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="style.css" />
+    <!-- displays site properly based on user's device -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&display=swap"
+      rel="stylesheet"
+    />
+    <title>Expenses chart component</title>
+  </head>
+  <body>
+    <div class="expenseChart-container">
+      <section class="expense__header">
+        <div class="expense__content">
+          <p>My balance</p>
+          <span class="balanceCalculate">$921.48</span>
+        </div>
+        <img src="./images/logo.svg" alt="" class="logo" />
+      </section>
+      <div class="graph__container">
+        <h1>Spending - Last 7 days</h1>
+
+        <div class="chart"></div>
+        <div class="footer__chart">
+          <div class="footer__content">
+            <p class="footer__text">Total this month</p>
+            <div class="totalMonth">$478.33</div>
+          </div>
+          <div class="footer__rate">
+            <div class="rate">+2.4%</div>
+            <p class="footer__text">from last month</p>
+          </div>
+        </div>
+      </div>
+      <!-- My balance $921.48 Spending - Last 7 days mon tue wed thu fri sat sun
+      Total this month $478.33 +2.4% from last month -->
+    </div>
+    <script src="./index.js"></script>
+  </body>
+</html>

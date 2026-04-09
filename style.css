@@ -1,0 +1,149 @@
+:root {
+  /* ### Primary */
+  --Red-400: hsl(10, 68%, 73%);
+  --Red-500: hsl(10, 79%, 65%);
+  --Blue-200: hsl(187, 27%, 67%);
+  --Blue-300: hsl(186, 34%, 65%);
+  --white--100: white;
+
+  /* ### Neutral */
+  --Brown-950: hsl(25, 47%, 15%);
+  --Brown-400: hsl(28, 10%, 53%);
+  --Red-100: hsl(26, 66%, 93%);
+
+  --fw-s: 400;
+  --fw-m: 700;
+
+  --fs-s: clamp(0.625rem, 0.4688rem + 0.5vw, 0.875rem);
+  --fs-m: clamp(0.75rem, 0.5156rem + 0.75vw, 1.125rem);
+  --fs-l: clamp(0.75rem, 0.0469rem + 2.25vw, 1.875rem);
+}
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+body {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+  font-family: "DM Sans", sans-serif;
+  background-color: var(--Red-100);
+  font-size: clamp(1rem, 0.9219rem + 0.25vw, 1.125rem);
+}
+
+.expenseChart-container {
+  display: flex;
+  align-items: center;
+  align-items: stretch;
+  gap: 10px;
+  flex-direction: column;
+  min-width: 300px;
+  max-width: 700px;
+}
+
+.expense__header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: var(--Red-500);
+  color: var(--white--100);
+  padding: 20px;
+  border-radius: 10px;
+}
+.expense__content {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  align-items: flex-start;
+}
+.balanceCalculate {
+  font-size: var(--fs-l);
+  font-weight: var(--fw-m);
+}
+
+.graph__container {
+  background: var(--white--100);
+  padding: 20px;
+  border-radius: 10px;
+}
+
+h1 {
+  font-size: var(--fs-l);
+  font-weight: var(--fw-m);
+  color: var(--Brown-950);
+  padding-bottom: 10px;
+}
+.chart {
+  display: flex;
+  gap: 10px;
+  align-items: flex-end;
+  width: 100%;
+  justify-content: space-evenly;
+  border-bottom: 1px solid var(--Red-100);
+  padding: 25px 0;
+}
+.spendingDay {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+}
+.spendingDay .day {
+  color: var(--Brown-400);
+  font-size: var(--fs-s);
+}
+.amount {
+  font-size: var(--fs-s);
+  background: var(--Brown-950);
+  color: var(--Red-100);
+  padding: 5px;
+  margin: 5px;
+  border-radius: 5px;
+  font-weight: var(--fs-s);
+  opacity: 0;
+  transition: all 0.2 ease-in-out;
+}
+.amount.active {
+  opacity: 1;
+}
+
+.daychart {
+  background: var(--Red-500);
+  border-radius: 5px;
+  width: 50px;
+  cursor: pointer;
+  transition: all 0.2s ease-in-out;
+}
+.daychart.active {
+  background: var(--Red-400);
+}
+.daychart.highest {
+  background-color: var(--Blue-300);
+}
+.daychart.highest:hover {
+  background-color: var(--Blue-200);
+}
+.footer__chart {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 25px 0 0 0;
+}
+.footer__text {
+  color: var(--Brown-400);
+  font-weight: var(--fw-s);
+  font-size: var(--fs-s);
+}
+
+.totalMonth {
+  color: var(--Brown-950);
+  font-weight: var(--fw-m);
+  font-size: var(--fs-l);
+}
+
+.rate {
+  font-weight: var(--fw-m);
+  font-size: var(--fs-s);
+}
